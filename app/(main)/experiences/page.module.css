@@ -1,0 +1,9 @@
+.page {
+  position: relative;
+  z-index: 5;
+  min-height: 100vh;
+  background-image: url("/assets/404error.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain; /* shows the whole illustration, no cropping */
+}
