@@ -6,7 +6,6 @@ import Footer from "../components/Footer";
 export default function MainLayout({ children }) {
   return (
     <div className={styles.wrapper}>
-      <HalftoneCorner />
       <CornerMenu />
       {children}
       <Footer />
