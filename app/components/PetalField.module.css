@@ -1,0 +1,19 @@
+.field {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.petal {
+  position: absolute;
+  top: -60px;
+  will-change: transform, opacity;
+}
+
+.petal svg {
+  display: block;
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.55))
+    drop-shadow(0 0 14px rgba(255, 255, 255, 0.25));
+}

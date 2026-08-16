@@ -1,0 +1,25 @@
+:root {
+  /* backgrounds */
+  --bg: #0a0a0c;
+  --panel: #111114;
+  --panel-2: #0d0d10;
+
+  /* lines */
+  --line: #232329;
+  --line-soft: #1a1a1f;
+
+  /* text */
+  --text: #f2f2f0;
+  --text-dim: #8c8c92;
+  --text-faint: #55555c;
+
+  /* discipline accent colors — reused as filter tags across Work */
+  --c-ux: #4fd8e8;      /* product / ux */
+  --c-graphic: #e84fa0; /* graphic design */
+  --c-game: #e8b84f;    /* game design */
+  --c-swe: #6be86f;     /* software engineering */
+
+  /* shared layout measurements */
+  --footer-height: 64px;
+  --corner-inset: 24px;
+}
