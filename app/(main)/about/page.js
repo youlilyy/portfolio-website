@@ -24,7 +24,7 @@ export default function AboutPage() {
             badminton, video games and just being around my friends.
           </p>
           <p>
-            Some of my all-time favourite video games are Hollow Knight,
+            Some of my all-time favourite video games include Hollow Knight,
             Cyberpunk 2077, Stray, Cloudpunk and Dave the Diver.
           </p>
           <p>
@@ -36,7 +36,7 @@ export default function AboutPage() {
 
         <div className={styles.aboutImageWrap}>
           <img
-            src="/assets/about-collage.png"
+            src="/assets/about-me-1.png"
             alt="A collage of photos of Lily"
             className={styles.aboutImage}
           />

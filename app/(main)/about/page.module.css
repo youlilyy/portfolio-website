@@ -1,5 +1,5 @@
 .aboutMain {
-  padding: 48px 64px;
+  padding: 64px 64px;
   width: 100%;
   margin: 0 auto;
   position: relative;
@@ -8,45 +8,50 @@
 .aboutHeading {
   text-align: center;
   font-family: var(--font-mono), monospace;
-  font-size: 14px;
-  letter-spacing: 0.05em;
+  font-size: 24px;
+  letter-spacing: 0.1em;
   color: #EAEAEA;
-  opacity: 0.6;
   margin-bottom: 48px;
 }
  
 .aboutLayout {
   display: flex;
   align-items: flex-start;
-  gap: 64px;
+  justify-content: space-between;
+  gap: 20px;
 }
  
 .aboutText {
   flex: 1 1 55%;
-  max-width: 1350px; /* stops text before it runs under the fixed image on the right */
+  padding: 64px 0px 0px 400px; /* top right bottom left */
+  max-width: 1090px; /* stops text before it runs under the fixed image on the right */
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 18px;
   font-family: var(--font-mono), monospace;
-  font-size: 14px;
+  font-size: 18px;
   line-height: 1.4;
   color: #EAEAEA;
+  letter-spacing: 0.075em;
+  min-width:0;
 }
+
 /* Fixed to the top-right corner, like a decoration */
 .aboutImageWrap {
-  position: fixed;
-  top: 200px;
-  right: 140px;
+  flex: 0 1 420px;
+  margin-top: 72px;
+  margin-right: 220px;
   width: 480px; /* controls the whole collage's size - adjust this */
   pointer-events: none;
   z-index: 1;
+  min-width: 0;
 }
 
 .aboutImage {
   display: block;
   width: 100%;
   height: auto;
-  transform: scale(1.6)
+  transform: scale(1.8)
 }
 
 /* Stack vertically on narrow screens */
