@@ -45,15 +45,16 @@
   font-family: var(--font-mono), monospace;
   letter-spacing: 0.05em;
   color: #EAEAEA;
-  margin: 0 0 0.05cqw;
+  margin: 0px 0 0.1cqw;
 }
 
 .tools {
   font-size: 18px;
   font-family: var(--font-mono), monospace;
   letter-spacing: 0.05em;
+  line-height: 1.5;
   color: #EAEAEA;
-  margin: 0 0 0.7cqw;
+  margin: 0.1cqw 0 0.7cqw;
 }
 
 /* The scrollable "doc" area - mixes paragraphs and images of any size, in any order */
@@ -93,8 +94,8 @@
 .paragraph {
   font-size: 16px;
   font-family: var(--font-mono), monospace;
-  letter-spacing: 0.03em;
-  line-height: 1.6;
+  letter-spacing: 0.1em;
+  line-height: 1.5;
   color: #EAEAEA;
   margin: 0 0 1cqw;
 }

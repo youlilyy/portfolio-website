@@ -11,7 +11,7 @@ import BreathingImage from "../components/BreathingImage";
 import Image from "next/image";
 
 const TAGLINES = [
-  "I design and build to make impact and create things that bring people together, or makes life a bit easier.",
+  "I design and build to make impact and create things that bring people together or makes life a bit easier.",
   "I believe in keeping things clear and efficient. Users shouldn't need to give it a second thought."
 ];
 
