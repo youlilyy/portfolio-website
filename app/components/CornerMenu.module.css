@@ -2,38 +2,27 @@
   position: fixed;
   top: var(--corner-inset);
   right: var(--corner-inset);
-  width: 40px;
-  height: 40px;
-  border: 1px solid var(--line);
-  border-radius: 2px;
-  background: var(--panel);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-mono), monospace;
-  font-size: 12px;
-  font-weight: 700;
+  width: 100px;
+  height: auto;
   cursor: pointer;
   z-index: 60;
-  transition: border-color 0.15s;
+  filter: drop-shadow(0 0 0 transparent);
+  transition: filter 0.2s ease;
 }
+
 .cornerMark:hover,
 .cornerMark.open {
-  border-color: var(--text);
+  filter: drop-shadow(0 0 6px rgba(217, 211, 211, 0.7));
 }
 
 .menu {
   position: fixed;
-  top: 68px;
+  top: 96px;
   right: var(--corner-inset);
-  width: 190px;
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 3px;
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+  width: 200px;
   z-index: 61;
   transform-origin: top right;
-  transform: scale(0.85);
+  transform: scale(0.9);
   opacity: 0;
   pointer-events: none;
   transition: transform 0.15s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.12s;
@@ -44,58 +33,51 @@
   pointer-events: auto;
 }
 
-.eyebrow {
-  font-family: var(--font-mono), monospace;
-  font-size: 10px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--text-faint);
-  padding: 10px 14px 8px;
-  border-bottom: 1px solid var(--line-soft);
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  padding-left: 32px;
 }
 
 .row {
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 10px 14px;
-  font-size: 13px;
-  color: var(--text-dim);
+  font-family: var(--font-mono), monospace;
+  font-size: 14px;
+  text-decoration: none;
+  color: #EAEAEA;
+  letter-spacing: 0.03em;
   cursor: pointer;
-  transition: background 0.12s, color 0.12s;
-}
-.row:hover {
-  background: var(--panel-2);
-  color: var(--text);
-}
-.row.current {
-  color: var(--text);
-}
-.glyph {
-  width: 14px;
-  text-align: center;
-  font-size: 12px;
-  color: var(--text-faint);
-}
-.row.current .glyph {
-  color: var(--c-graphic);
-}
-.dot {
-  margin-left: auto;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--c-graphic);
-  opacity: 0;
-}
-.row.current .dot {
-  opacity: 1;
+  transition: color 0.2s ease, filter 0.2s ease;
 }
 
-.hint {
-  font-family: var(--font-mono), monospace;
-  font-size: 10px;
-  color: var(--text-faint);
-  padding: 8px 14px;
-  border-top: 1px solid var(--line-soft);
+.row:hover {
+  color: #EAEAEA;
+  filter: drop-shadow(0 0 4px #D9D3D3)
+}
+
+.chevron {
+  font-size: 12px;
+  color: #EAEAEA;
+  transition: color 0.2s ease;
+}
+
+.row:hover .chevron {
+  color: #EAEAEA;
+  filter: drop-shadow(0 0 4px #D9D3D3)
+}
+
+/* Current page indicator - dimmed, still glows on hover like the rest */
+.active,
+.active .chevron {
+  color: #c9c9c9de;
+}
+ 
+.active:hover,
+.active:hover .chevron {
+  color: #c9c9c9de;
+  filter: none;
 }

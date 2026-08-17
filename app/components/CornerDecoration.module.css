@@ -1,0 +1,93 @@
+.wrap {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 320px;
+  height: 340px;
+  pointer-events: none;
+  z-index: 1; /* stays below CornerMenu (z-index 60/61) */
+}
+
+.wrap img {
+  position: absolute;
+  display: block;
+}
+
+/* Anchor piece: big star/cross burst, top-right corner */
+.starCluster {
+  top: 0;
+  right: 0;
+  z-index: 4;
+  width: 258px;
+  height: auto;
+}
+
+/* Arrow-shaped burst, sits slightly left/below the star cluster */
+.arrowBurst {
+  top: 76px;
+  right: 0px;
+  z-index: 4;
+  width: 201px;
+  height: auto;
+}
+
+/* Fade strip, extends the dot-fade further left/down */
+.fadeStrip {
+  top: 0px;
+  right: 150px;
+  width: 200px;
+  height: auto;
+}
+
+/* Swirl, sits lower and further right */
+.swirl {
+  top: 10px;
+  right: 0px;
+  z-index: 2;
+  width: 153px;
+  height: auto;
+}
+
+/* Small sparkle accents scattered around the cluster */
+.sparkleA {
+  top: 34px;
+  right: 264px;
+  width: 82px;
+  height: auto;
+}
+
+.sparkleB {
+  top: 2px;
+  right: 96px;
+  width: 71px;
+  height: auto;
+}
+
+.sparkleC {
+  top: 200px;
+  right: 96px;
+  width: 59px;
+  height: auto;
+}
+
+.sparkleD {
+  top: 0px;
+  right: 0px;
+  width: 40px;
+  height: auto;
+}
+
+.sparkleE {
+  top: 324px;
+  right: 0px;
+  width: 123px;
+  height: auto;
+}
+
+.sparkleF {
+  top: 50px;
+  right: 248px;
+  width: 244px;
+  height: auto;
+}
+

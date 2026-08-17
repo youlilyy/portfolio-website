@@ -99,8 +99,7 @@ export default function HomePage() {
         </button>
       </div>
         <nav className={styles.nav}>
-          <Link href="/work" className={styles.navLink}>My Works</Link>
-          <Link href="/experiences" className={styles.navLink}>Experiences</Link>
+          <Link href="/work" className={styles.navLink}>Experiences</Link>
           <Link href="/about" className={styles.navLink}>About Me</Link>
           <Link href="/resume" className={`${styles.navLink} mono`}>Resume</Link>
         </nav>

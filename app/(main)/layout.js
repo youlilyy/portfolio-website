@@ -1,5 +1,4 @@
 import CornerMenu from "../components/CornerMenu";
-import HalftoneCorner from "../components/HalftoneCorner";
 import styles from "./layout.module.css";
 import Footer from "../components/Footer";
 

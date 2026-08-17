@@ -25,4 +25,7 @@ a {
   font-family: var(--font-mono), monospace;
 }
 
+html, body {
+  overflow: hidden;
+}
 

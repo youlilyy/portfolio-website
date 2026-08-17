@@ -1,9 +1,10 @@
 .page {
-  position: relative;
-  z-index: 5;
-  min-height: 100vh;
-  background-image: url("/assets/404errortransparent.png");
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background-image: url("/assets/404errorlightgray.png");
   background-repeat: no-repeat;
   background-position: center;
-  background-size: cover; 
+  background-size: cover;
+  overflow: hidden; 
 }

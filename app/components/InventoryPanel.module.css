@@ -1,0 +1,22 @@
+.panel {
+  position: relative;
+  width: 100%;
+  z-index: 7;
+  max-width: 1508px;
+  margin: 24px auto 0;
+  background-image: url("/assets/inventory-bg-4.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  aspect-ratio: 1280 / 762;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+.header {
+  text-align: center;
+  font-family: var(--font-mono), monospace;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  color: #333;
+  margin-bottom: 16px;
+}

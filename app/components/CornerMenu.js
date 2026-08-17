@@ -6,10 +6,10 @@ import { usePathname } from "next/navigation";
 import styles from "./CornerMenu.module.css";
 
 const DESTINATIONS = [
-  { href: "/", label: "Home", glyph: "●" },
-  { href: "/work", label: "Work", glyph: "■" },
-  { href: "/experiences", label: "Experiences", glyph: "◆" },
-  { href: "/about", label: "About", glyph: "●" },
+  { href: "/", label: "Home" },
+  { href: "/work", label: "Experiences" },
+  { href: "/about", label: "About Me" },
+  { href: "/resume", label: "Resume" },
 ];
 
 export default function CornerMenu() {
@@ -42,31 +42,31 @@ export default function CornerMenu() {
 
   return (
     <>
-      <div
+      <img
         ref={markRef}
+        src="/assets/dropdown lily.png"
+        alt="Open menu"
         className={`${styles.cornerMark} ${open ? styles.open : ""}`}
         onClick={() => setOpen((v) => !v)}
-      >
-        LY
-      </div>
+      />
       <div ref={menuRef} className={`${styles.menu} ${open ? styles.open : ""}`}>
-        <div className={styles.eyebrow}>&gt; select</div>
-        {DESTINATIONS.map((d) => {
-          const isCurrent = pathname === d.href;
-          return (
-            <Link
-              key={d.href}
-              href={d.href}
-              className={`${styles.row} ${isCurrent ? styles.current : ""}`}
-              onClick={() => setOpen(false)}
-            >
-              <span className={styles.glyph}>{d.glyph}</span>
-              {d.label}
-              <span className={styles.dot} />
-            </Link>
-          );
-        })}
-        <div className={styles.hint}>[esc] close</div>
+        <div className={styles.list}>
+          {DESTINATIONS.map((d) => {
+            const isActive = d.href === pathname;
+            return (
+              <Link
+                key={d.href}
+                href={d.href}
+                className={`${styles.row} ${isActive ? styles.active : ""}`}
+                onClick={() => setOpen(false)}
+                aria-current={isActive ? "page" : undefined}
+              >
+                <span className={styles.chevron}>&gt;</span>
+                {d.label}
+              </Link>
+            );
+          })}
+        </div>
       </div>
     </>
   );

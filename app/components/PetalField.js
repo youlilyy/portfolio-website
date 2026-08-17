@@ -47,7 +47,7 @@ export default function PetalField() {
       setTimeout(() => {
         setPetals((prev) => prev.filter((p) => p.id !== id));
       }, (petal.duration + petal.delay) * 1000 + 200);
-    }, 5000);
+    }, 4000);
 
     return () => {
       mountedRef.current = false;
