@@ -1,6 +1,7 @@
 .wrap {
   perspective: 800px;
   display: inline-block;
+  transform: scale(3);
 }
 
 .img {

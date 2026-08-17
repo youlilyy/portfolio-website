@@ -1,16 +1,21 @@
 .carousel {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 64px 12px;
+  gap: 1cqw;
+  padding-top: 5cqw;
+  padding-bottom: 2cqw;
+  padding-left: 1cqw;
+  padding-right: 1cqw;
 }
 
 .track {
   display: flex;
-  gap: 12px;
-  overflow-x: auto;
+  align-items: center;
+  gap: 1cqw;
+  height: 9.5cqw; 
+  overflow: hidden auto;
   scroll-behavior: smooth;
-  padding: 10px 4px; /* room for the scaled/glowing selected thumb */
+  padding: 0.8cqw 0.3cqw;
 }
 
 .track::-webkit-scrollbar {
@@ -19,9 +24,9 @@
 
 .thumb {
   flex: 0 0 auto;
-  width: 140px;
-  height: 110px;
-  border-radius: 8px;
+  width: 12cqw;  
+  height: 9.5cqw; 
+  border-radius: 0.6cqw;
   overflow: hidden;
   opacity: 0.7;
   transform: scale(0.94);
@@ -33,6 +38,10 @@
   height: 100%;
   object-fit: cover;
   display: block;
+  overflow: hidden;
+  text-indent: 100%;
+  white-space: nowrap;
+  color: transparent;
 }
 
 .selected {
@@ -46,15 +55,14 @@
   border: none;
   font-family: var(--font-mono), monospace;
   color: #EAEAEA;
-  font-size: 20px;
+  font-size: clamp(14px, 1.6cqw, 26px);
   cursor: pointer;
-  padding: 8px;
+  padding: 0.6cqw;
   flex-shrink: 0;
-  transition: filter 0.3s ease;
+  transition: color 0.2s ease, filter 0.2s ease;
 }
 
-
-.arrow:hover{
-  filter: drop-shadow(0 0 2px #D9D3D3)
-          drop-shadow(0 0 4px #D9D3D3);
+.arrow:hover {
+  color: #EAEAEA;
+  filter: drop-shadow(0 0 4px #D9D3D3);
 }

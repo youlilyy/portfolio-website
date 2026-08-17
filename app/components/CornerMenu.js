@@ -9,7 +9,7 @@ const DESTINATIONS = [
   { href: "/", label: "Home" },
   { href: "/work", label: "Experiences" },
   { href: "/about", label: "About Me" },
-  { href: "/resume", label: "Resume" },
+  { href: "/LilyYouResume.pdf", label: "Resume", external: true },
 ];
 
 export default function CornerMenu() {

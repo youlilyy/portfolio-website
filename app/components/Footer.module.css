@@ -1,18 +1,18 @@
 .footer {
   position: fixed;
   bottom: 25px;
-  left: 25px;
-  right: 25px;
+  left: 50px;
+  right: 50px;
   height: var(--footer-height);
   display: flex;
   align-items: flex-end;   /* was center */
   justify-content: space-between;
   font-family: var(--font-mono), monospace;
-  font-size: 12px;
+  font-size: 14px;
   color: #252525;
   background: var(--bg);
   z-index: 2;
-  opacity: 0.9;
+  opacity: 0.95;
 }
 
 .footerImage {
@@ -29,7 +29,7 @@
 
 .socials {
   display: flex;
-  gap: 12px;
+  gap: 20px;
   align-items: center;
 }
 .socials a {
@@ -38,6 +38,11 @@
 }
 .socials a:hover {
   color: #555555ec;
+}
+
+.socials svg {
+  width: 28px;
+  height: 28px;
 }
 
 .copyWrap {

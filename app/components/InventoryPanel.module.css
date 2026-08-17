@@ -1,22 +1,24 @@
 .panel {
   position: relative;
-  width: 100%;
-  z-index: 7;
-  max-width: 1508px;
-  margin: 24px auto 0;
+  width: min(1620px, 100%, calc(90vh * 1620 / 975));
+  margin: 0 auto;
   background-image: url("/assets/inventory-bg-4.png");
   background-size: 100% 100%;
   background-repeat: no-repeat;
-  aspect-ratio: 1280 / 762;
+  aspect-ratio: 1620 / 975;
   display: flex;
   flex-direction: column;
-  padding: 20px;
+  padding: 1.235cqw; /* was 20px, at 1620px base width */
+  container-type: inline-size; /* children can size relative to THIS box's width */
+  z-index: 50;
+  overflow: hidden;
 }
+
 .header {
   text-align: center;
   font-family: var(--font-mono), monospace;
-  font-size: 14px;
+  font-size: clamp(10px, 0.864cqw, 16px);
   letter-spacing: 0.05em;
   color: #333;
-  margin-bottom: 16px;
+  margin-bottom: 0.988cqw;
 }

@@ -101,7 +101,9 @@ export default function HomePage() {
         <nav className={styles.nav}>
           <Link href="/work" className={styles.navLink}>Experiences</Link>
           <Link href="/about" className={styles.navLink}>About Me</Link>
-          <Link href="/resume" className={`${styles.navLink} mono`}>Resume</Link>
+          <a href="/LilyYouResume.pdf" target="_blank" rel="noopener noreferrer" className={styles.navLink}>
+            Resume
+          </a>
         </nav>
       </div>
       <Footer />

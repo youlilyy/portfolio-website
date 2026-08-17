@@ -12,8 +12,8 @@ const LAYERS = [
   { src: "/assets/multiple small flowers.png", className: styles.sparkleB },         // pixel-pattern_4 (71x68)
   { src: "/assets/star pixel 1.png", className: styles.sparkleC },         // pixel-pattern_6 (59x61)
   { src: "/assets/small flower pixel.png", className: styles.sparkleD },         // pixel-pattern_3 (40x26)
-  { src: "/assets/halftone tear drop.png", className: styles.sparkleE },         // asset 4 1 (123 x 198)
-  { src: "/assets/halftone skinny feather.png", className: styles.sparkleF },         // asset 7 1 (244 x 216)
+  //{ src: "/assets/halftone tear drop.png", className: styles.sparkleE },         asset 4 1 (123 x 198)
+  //{ src: "/assets/halftone skinny feather.png", className: styles.sparkleF },         asset 7 1 (244 x 216)
 ];
 
 export default function CornerDecoration() {

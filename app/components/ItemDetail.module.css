@@ -2,78 +2,127 @@
   display: flex;
   flex: 1;
   min-height: 0;
-  padding: 32px 16px 16px;
-  gap: 24px;
+  overflow: hidden; /* the scroll now happens inside .contentScroll, not here */
+  padding: 0.6cqw 0.988cqw 0.988cqw;
+  gap: 1.481cqw;
 }
 
 .left {
   flex: 0 0 33%;
   display: flex;
   flex-direction: column;
-  padding-right: 12px;
+  padding-right: 0.741cqw;
+  min-height: 0;
 }
 
-.tags {
-  font-size: 13px;
-  font-family: var(--font-mono), monospace;
-  color: #EAEAEA;
-  margin-bottom: 4px;
-}
-
-.tools {
-  font-size: 12px;
-  font-family: var(--font-mono), monospace;
-  color: #EAEAEA;
-  margin-bottom: 16px;
-}
-
-.description {
+.spinWrap {
   flex: 1;
-  font-size: 14px;
-  line-height: 1.5;
-  color: #EAEAEA;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .meta {
-  font-size: 13px;
+  font-size: clamp(12px, 1.4cqw, 20px);
   font-family: var(--font-mono), monospace;
+  letter-spacing: 0.05em;
   color: #EAEAEA;
   text-align: left;
+  padding: 0.247cqw 0.494cqw 0.494cqw 2cqw;
 }
 
 .right {
   display: flex;
+  flex-direction: column;
   align-items: flex-start;
   flex: 1;
   min-width: 0;
+  min-height: 0;
 }
 
-.imageRow {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-
-.imageGrid {
-  display: flex;
-  gap: 12px;
-}
-
-.image {
-  flex: 0 0 auto;
-  width: 145px;
-  height: 155px;
-  object-fit: cover;
-  border-radius: 8px;
-}
-
-.arrow {
-  background: none;
-  border: none;
+.tags {
+  font-size: 18px;
   font-family: var(--font-mono), monospace;
+  letter-spacing: 0.05em;
   color: #EAEAEA;
-  font-size: 20px;
-  cursor: pointer;
-  padding: 4px;
-  flex-shrink: 0;
+  margin: 0 0 0.05cqw;
+}
+
+.tools {
+  font-size: 18px;
+  font-family: var(--font-mono), monospace;
+  letter-spacing: 0.05em;
+  color: #EAEAEA;
+  margin: 0 0 0.7cqw;
+}
+
+/* The scrollable "doc" area - mixes paragraphs and images of any size, in any order */
+.contentScroll {
+  flex: 1;
+  width: 100%;
+  box-sizing: border-box; /* padding no longer adds extra width, stays inside its column */
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 1cqw; /* keeps text from running under the scrollbar */
+
+  /* Firefox scrollbar styling */
+  scrollbar-width: thin;
+  scrollbar-color: rgba(234, 234, 234, 0.5) rgba(255, 255, 255, 0.06);
+}
+
+/* Chrome/Edge/Safari scrollbar styling */
+.contentScroll::-webkit-scrollbar {
+  width: 0.6cqw;
+}
+
+.contentScroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 999px;
+}
+
+.contentScroll::-webkit-scrollbar-thumb {
+  background: rgba(234, 234, 234, 0.5);
+  border-radius: 999px;
+}
+
+.contentScroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(234, 234, 234, 0.8);
+}
+
+.paragraph {
+  font-size: 16px;
+  font-family: var(--font-mono), monospace;
+  letter-spacing: 0.03em;
+  line-height: 1.6;
+  color: #EAEAEA;
+  margin: 0 0 1cqw;
+}
+
+.contentImage {
+  display: block;
+  max-width: 100%;   /* never overflows the column width */
+  max-height: 35cqw; /* keeps a single image from towering over everything else */
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 0.494cqw;
+  margin: 0.5cqw 0 1cqw;
+}
+
+.imageRowBlock {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.741cqw;
+  margin: 0.5cqw 0 1cqw;
+}
+
+.rowImage {
+  flex: 1;
+  min-width: 0;
+  max-height: 22cqw; /* a bit shorter than a single image, since they share the row */
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 0.2cqw;
 }
